@@ -1,0 +1,4 @@
+{"ts": "2026-12-15T09:05:00+05:30", "step_id": "s1", "kind": "approve", "modality": "text", "actor": "anubhav", "ref": "evidence/charge.png"}
+{"ts": "2026-12-15T09:10:00+05:30", "step_id": "s2", "kind": "approve", "modality": "voice", "actor": "anubhav", "ref": "evidence/note-v1.txt"}
+{"ts": "2026-12-15T09:12:00+05:30", "step_id": "s3", "kind": "approve", "modality": "text", "actor": "agent", "note": "ready to send"}
+{"ts": "2026-12-15T09:15:00+05:30", "step_id": "s3", "kind": "approve", "modality": "text", "actor": "anubhav", "ref": "evidence/refund-summary.txt"}

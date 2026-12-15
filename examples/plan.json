@@ -1,0 +1,1 @@
+{"plan_id":"refund-2026-12-15","steps":[{"id":"s1","proposed_by":"agent","title":"Verify the duplicate charge"},{"id":"s2","proposed_by":"agent","title":"Draft the refund note"},{"id":"s3","irreversible":true,"proposed_by":"agent","quorum":2,"required_roles":["finance"],"title":"Send the refund"}],"title":"Refund a duplicate charge and notify the customer"}
